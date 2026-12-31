@@ -1,22 +1,22 @@
 <div align="center">
 
-![Banner animado do Mr Loran3k](assets/banner.svg)
+![Banner animado do Mr Loran3k - DEV, Ciberseguranca e Java](assets/banner.svg)
 
 <br>
 
 <a href="https://github.com/DevLoran3K">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=880&height=64&lines=Bem-vindo+ao+meu+perfil!;Criando+jogos+com+Godot+e+Unity;Automacao%2C+bots+e+IA+no+dia+a+dia;Android+%7C+Python+%7C+Node.js+%7C+Blender;Sempre+aprendendo+algo+novo..." alt="Texto animado de boas-vindas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2800&pause=900&color=FF3B30&center=true&vCenter=true&width=880&height=64&lines=Bem-vindo+ao+meu+perfil!;DEV+%C2%B7+Java+%C2%B7+Python+%C2%B7+Android;Ciberseguranca+e+boas+praticas;Codigo+limpo%2C+seguro+e+profissional" alt="Texto animado de boas-vindas" />
 </a>
 
 <br><br>
 
 <a href="https://github.com/DevLoran3K?tab=followers">
-  <img src="https://img.shields.io/github/followers/DevLoran3K?label=Followers&style=for-the-badge&logo=github&color=8B5CF6&labelColor=120A26" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/DevLoran3K?label=Followers&style=for-the-badge&logo=github&color=E10600&labelColor=000000" alt="Followers" />
 </a>
 <a href="https://github.com/DevLoran3K?tab=repositories">
-  <img src="https://img.shields.io/github/stars/DevLoran3K?style=for-the-badge&logo=github&color=22D3EE&labelColor=120A26" alt="Estrelas totais" />
+  <img src="https://img.shields.io/github/stars/DevLoran3K?style=for-the-badge&logo=github&color=27272A&labelColor=000000" alt="Estrelas totais" />
 </a>
-<img src="https://komarev.com/ghpvc/?username=DevLoran3K&label=Visitas&color=8B5CF6&style=for-the-badge" alt="Contador de visitas" />
+<img src="https://komarev.com/ghpvc/?username=DevLoran3K&label=Visitas&color=E10600&style=for-the-badge" alt="Contador de visitas" />
 
 </div>
 
@@ -24,15 +24,15 @@
 
 ## 👨‍💻 Sobre mim
 
-E aí! Eu sou o **Mr Loran3k** — brasileiro 🇧🇷, entusiasta de **jogos, automação e inteligência artificial**. Gosto de transformar ideias em coisas que funcionam: jogos, ferramentas, bots e fluxos que economizam tempo.
+Olá! Eu sou o **Mr Loran3k**, desenvolvedor brasileiro focado em **Java** e no ecossistema ao redor dele — Python, JavaScript/TypeScript, Node.js e Android. Tenho interesse crescente em **Cibersegurança**: estudo defesa, redes e boas práticas para escrever código mais seguro desde a concepção.
 
-- 🎮 **Atualmente:** construindo um jogo de cidade/fazenda em **Godot** (GDScript) — sistema viário, prédios, árvores, colisões e player.
-- 🤖 **No dia a dia:** configuro agentes de IA, MCPs e automações (este perfil foi organizado com ajuda de IA!).
-- 📱 **Também exploro:** desenvolvimento **Android** (SDK/ADB), apps com temas e cursos, e integrações.
-- 🧊 **Criação 3D:** **Blender** para assets e cenas, além de **Unity** e todo o ecossistema de games.
-- ⚡ **Curto:** código limpo, ferramentas open source, terminal, e aquele `automatiza isso aí`.
+- 💻 **Desenvolvimento:** Java, Python, JavaScript/TypeScript, Node.js e C#
+- 📱 **Android:** SDK/ADB, construção de apps e integrações
+- 🛡️ **Cibersegurança:** estudo contínuo de redes, defesa e desenvolvimento seguro
+- 🐧 **Ferramentas:** Git, GitHub, Linux/WSL, PowerShell e VS Code
+- 🎮 **Fora do horário:** gamer — e sempre atrás do próximo projeto
 
-> *"Não é sobre ter tempo, é sobre criar sistemas que trabalham por você."*
+> *"Código profissional é código legível, testável e seguro."*
 
 ---
 
@@ -40,24 +40,19 @@ E aí! Eu sou o **Mr Loran3k** — brasileiro 🇧🇷, entusiasta de **jogos, a
 
 <div align="center">
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
-![Godot](https://img.shields.io/badge/Godot-478CFF?style=for-the-badge&logo=godotengine&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-111111?style=for-the-badge&logo=unity&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![Linux/WSL](https://img.shields.io/badge/Linux/WSL-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ollama/IA](https://img.shields.io/badge/IA%20Local-Ollama-7C3AED?style=for-the-badge&logo=ollama&logoColor=white)
 
 </div>
 
@@ -67,16 +62,16 @@ E aí! Eu sou o **Mr Loran3k** — brasileiro 🇧🇷, entusiasta de **jogos, a
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=DevLoran3K&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D0B1A&title_color=C4B5FD&icon_color=22D3EE&text_color=E5E7EB&border_radius=14&count_private=true" alt="Estatísticas do GitHub" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevLoran3K&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D0B1A&title_color=C4B5FD&text_color=E5E7EB&border_radius=14&langs_count=8" alt="Linguagens mais usadas" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=DevLoran3K&show_icons=true&hide_border=true&bg_color=070707&title_color=FF2E2E&icon_color=FF6B6B&text_color=EDEDED&border_radius=14&count_private=true" alt="Estatísticas do GitHub" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevLoran3K&layout=compact&hide_border=true&bg_color=070707&title_color=FF2E2E&text_color=EDEDED&border_radius=14&langs_count=8" alt="Linguagens mais usadas" />
 
 <br><br>
 
-<img height="175" src="https://streak-stats.demolab.com/?user=DevLoran3K&theme=tokyonight&hide_border=true&background=0D0B1A&ring=8B5CF6&fire=22D3EE&currStreakLabel=C4B5FD&sideLabels=E5E7EB&dates=9CA3AF&border_radius=14" alt="Sequência de contribuições" />
+<img height="175" src="https://streak-stats.demolab.com/?user=DevLoran3K&hide_border=true&background=070707&ring=E10600&fire=FF2E2E&currStreakLabel=FF6B6B&sideLabels=E5E5E5&dates=A3A3A3&border_radius=14" alt="Sequência de contribuições" />
 
 <br><br>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DevLoran3K&bg_color=0D0B1A&color=E5E7EB&line=8B5CF6&point=22D3EE&area=true&area_color=8B5CF6&hide_border=true&theme=tokyo-night&custom_title=Atividade%20de%20Contribuicoes" alt="Gráfico de atividade" />
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DevLoran3K&bg_color=070707&color=EDEDED&line=E10600&point=FF2E2E&area=true&area_color=E10600&hide_border=true&custom_title=Atividade%20de%20Contribuicoes" alt="Gráfico de atividade" />
 
 </div>
 
@@ -105,8 +100,8 @@ E aí! Eu sou o **Mr Loran3k** — brasileiro 🇧🇷, entusiasta de **jogos, a
   1. Vá no seu perfil > Customize your pins > fixe até 6 repositórios.
   2. Troque o bloco abaixo por cards de projetos, por exemplo:
 
-  <a href="https://github.com/DevLoran3K/seu-jogo">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DevLoran3K&repo=seu-jogo&theme=tokyonight&hide_border=true&bg_color=0D0B1A&title_color=C4B5FD&icon_color=22D3EE" />
+  <a href="https://github.com/DevLoran3K/seu-projeto">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DevLoran3K&repo=seu-projeto&hide_border=true&bg_color=070707&title_color=FF2E2E&icon_color=FF6B6B" />
   </a>
 -->
 
@@ -114,7 +109,7 @@ E aí! Eu sou o **Mr Loran3k** — brasileiro 🇧🇷, entusiasta de **jogos, a
 
 🚧 **Os primeiros projetos estão chegando...**
 
-Em breve os repositórios fixados (jogo de cidade em Godot, automações e apps) aparecem aqui!
+Em breve os repositórios fixados (projetos Java, apps Android e estudos de cibersegurança) aparecem aqui!
 
 </div>
 
@@ -125,7 +120,7 @@ Em breve os repositórios fixados (jogo de cidade em Godot, automações e apps)
 <div align="center">
 
 <a href="mailto:rafaelloran120@gmail.com">
-  <img src="https://img.shields.io/badge/Email-rafaelloran120%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
+  <img src="https://img.shields.io/badge/Email-rafaelloran120%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" />
 </a>
 <a href="https://github.com/DevLoran3K">
   <img src="https://img.shields.io/badge/GitHub-DevLoran3K-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
@@ -146,6 +141,6 @@ Em breve os repositórios fixados (jogo de cidade em Godot, automações e apps)
 
 ⭐ **Se curtir algum projeto, deixa uma estrela — isso ajuda demais!**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1500&color=67E8F9&center=true&vCenter=true&width=600&height=40&lines=Obrigado+por+visitar!+%F0%9F%9A%80;Feito+com+%E2%9D%A4%EF%B8%8F+e+muito+caf%C3%A9+%E2%98%95" alt="Mensagem final" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&pause=1500&color=FF6B6B&center=true&vCenter=true&width=600&height=40&lines=Obrigado+por+visitar!;Java+%C2%B7+Seguranca+%C2%B7+C%C3%B3digo" alt="Mensagem final" />
 
 </div>

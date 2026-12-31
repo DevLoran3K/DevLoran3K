@@ -1,68 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none" role="img" aria-label="Avatar Mr Loran3k">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none" role="img" aria-label="Avatar Mr Loran3k DEV">
   <defs>
     <linearGradient id="abg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#120A26"/>
-      <stop offset="0.55" stop-color="#1B0F3D"/>
-      <stop offset="1" stop-color="#070A18"/>
+      <stop stop-color="#0A0A0A"/>
+      <stop offset="0.6" stop-color="#160404"/>
+      <stop offset="1" stop-color="#080808"/>
     </linearGradient>
     <linearGradient id="aring" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#8B5CF6"/>
-      <stop offset="0.5" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#EC4899"/>
+      <stop stop-color="#FF3B30"/>
+      <stop offset="0.55" stop-color="#E10600"/>
+      <stop offset="1" stop-color="#7F1D1D"/>
     </linearGradient>
-    <linearGradient id="atext" x1="110" y1="150" x2="290" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="atext" x1="110" y1="300" x2="290" y2="360" gradientUnits="userSpaceOnUse">
       <stop stop-color="#FFFFFF"/>
-      <stop offset="0.5" stop-color="#E9D5FF"/>
-      <stop offset="1" stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#F87171"/>
     </linearGradient>
-    <radialGradient id="aglow" cx="0.5" cy="0.42" r="0.6">
-      <stop stop-color="#8B5CF6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    <radialGradient id="aglow" cx="0.5" cy="0.4" r="0.62">
+      <stop stop-color="#E10600" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#E10600" stop-opacity="0"/>
     </radialGradient>
-    <filter id="ag" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="6" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
   </defs>
 
   <rect width="400" height="400" fill="url(#abg)"/>
-  <circle cx="200" cy="180" r="170" fill="url(#aglow)"/>
+  <circle cx="200" cy="178" r="175" fill="url(#aglow)"/>
 
-  <!-- anel girando -->
-  <circle cx="200" cy="200" r="168" stroke="url(#aring)" stroke-width="5" stroke-linecap="round" stroke-dasharray="264 792" opacity="0.9">
-    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="14s" repeatCount="indefinite"/>
+  <!-- anel profissional girando devagar -->
+  <circle cx="200" cy="200" r="170" stroke="url(#aring)" stroke-width="5" stroke-linecap="round" stroke-dasharray="190 878" opacity="0.95">
+    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="30s" repeatCount="indefinite"/>
   </circle>
-  <circle cx="200" cy="200" r="150" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="4 10"/>
+  <circle cx="200" cy="200" r="152" stroke="#E10600" stroke-opacity="0.35" stroke-width="1.5"/>
 
-  <!-- orelhas de lince geometricas -->
-  <path d="M118 128 L104 66 L168 104 Z" fill="#2A1A55" stroke="#8B5CF6" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M282 128 L296 66 L232 104 Z" fill="#2A1A55" stroke="#22D3EE" stroke-width="4" stroke-linejoin="round"/>
-  <path d="M116 112 L110 82 L142 102 Z" fill="#22D3EE" opacity="0.55"/>
-  <path d="M284 112 L290 82 L258 102 Z" fill="#EC4899" opacity="0.55"/>
+  <!-- selo DEV -->
+  <text x="200" y="84" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-weight="700" font-size="15" letter-spacing="8" fill="#F87171">// DEV</text>
 
-  <!-- rosto -->
-  <path d="M200 108 C146 108 112 146 112 196 C112 252 150 292 200 292 C250 292 288 252 288 196 C288 146 254 108 200 108 Z" fill="#1C1140" stroke="url(#aring)" stroke-width="4"/>
+  <!-- orelhas geometricas -->
+  <path d="M120 156 L104 70 L180 118 Z" fill="#111111" stroke="#E10600" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M280 156 L296 70 L220 118 Z" fill="#111111" stroke="#F5F5F5" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M122 132 L116 92 L148 112 Z" fill="#E10600" opacity="0.75"/>
+  <path d="M278 132 L284 92 L252 112 Z" fill="#FFFFFF" opacity="0.28"/>
 
-  <!-- olhos neon -->
-  <path d="M146 182 L182 192 L146 204 Z" fill="#67E8F9" filter="url(#ag)">
-    <animate attributeName="opacity" values="1;0.55;1" dur="3.4s" repeatCount="indefinite"/>
+  <!-- rosto limpo -->
+  <path d="M200 112 C148 112 114 148 114 198 C114 254 152 294 200 294 C248 294 286 254 286 198 C286 148 252 112 200 112 Z" fill="#0C0C0C" stroke="url(#aring)" stroke-width="4"/>
+
+  <!-- olhos em fenda vermelhos -->
+  <path d="M144 186 L184 196 L144 208 Z" fill="#FF2E2E">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3.6s" repeatCount="indefinite"/>
   </path>
-  <path d="M254 182 L218 192 L254 204 Z" fill="#F0ABFC" filter="url(#ag)">
-    <animate attributeName="opacity" values="1;0.55;1" dur="3.4s" repeatCount="indefinite"/>
+  <path d="M256 186 L216 196 L256 208 Z" fill="#FF2E2E">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3.6s" repeatCount="indefinite"/>
   </path>
 
-  <!-- focinho / nariz -->
-  <path d="M188 232 L212 232 L200 246 Z" fill="#C4B5FD"/>
-  <path d="M200 246 L200 258 M200 258 C192 266 182 264 178 258 M200 258 C208 266 218 264 222 258" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <!-- focinho minimalista -->
+  <path d="M189 234 L211 234 L200 247 Z" fill="#F87171"/>
+  <path d="M200 247 L200 258 M200 258 C193 265 184 264 180 258 M200 258 C207 265 216 264 220 258" stroke="#FCA5A5" stroke-width="3" stroke-linecap="round" fill="none"/>
 
-  <!-- bigodes -->
-  <g stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round" opacity="0.8">
-    <path d="M128 226 L172 236"/>
-    <path d="M126 244 L170 246"/>
-    <path d="M272 226 L228 236"/>
-    <path d="M274 244 L230 246"/>
+  <!-- bigodes discretos -->
+  <g stroke="#991B1B" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <path d="M130 228 L172 237"/>
+    <path d="M128 246 L172 247"/>
+    <path d="M270 228 L228 237"/>
+    <path d="M272 246 L228 247"/>
   </g>
 
-  <!-- monograma -->
-  <text x="200" y="356" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-weight="800" font-size="40" letter-spacing="6" fill="url(#atext)">L3K</text>
+  <text x="200" y="358" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-weight="800" font-size="40" letter-spacing="6" fill="url(#atext)">L3K</text>
 </svg>
