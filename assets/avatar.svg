@@ -1,24 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none" role="img" aria-label="Mr Loran3k monograma">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none" role="img" aria-label="Avatar Mr Loran3k DEV">
   <defs>
     <linearGradient id="abg" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0C0C0C"/>
-      <stop offset="1" stop-color="#070707"/>
+      <stop stop-color="#0A0A0A"/>
+      <stop offset="0.6" stop-color="#160404"/>
+      <stop offset="1" stop-color="#080808"/>
     </linearGradient>
+    <linearGradient id="aring" x1="40" y1="40" x2="360" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF3B30"/>
+      <stop offset="0.55" stop-color="#E10600"/>
+      <stop offset="1" stop-color="#7F1D1D"/>
+    </linearGradient>
+    <linearGradient id="atext" x1="110" y1="300" x2="290" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F87171"/>
+    </linearGradient>
+    <radialGradient id="aglow" cx="0.5" cy="0.4" r="0.62">
+      <stop stop-color="#E10600" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#E10600" stop-opacity="0"/>
+    </radialGradient>
   </defs>
 
   <rect width="400" height="400" fill="url(#abg)"/>
+  <circle cx="200" cy="178" r="175" fill="url(#aglow)"/>
 
-  <!-- anel fino com arco vermelho -->
-  <circle cx="200" cy="200" r="170" stroke="#262626" stroke-width="2" fill="none"/>
-  <circle cx="200" cy="200" r="170" stroke="#E10600" stroke-width="3" stroke-linecap="round" stroke-dasharray="140 928" fill="none">
-    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="60s" repeatCount="indefinite"/>
+  <!-- anel profissional girando devagar -->
+  <circle cx="200" cy="200" r="170" stroke="url(#aring)" stroke-width="5" stroke-linecap="round" stroke-dasharray="190 878" opacity="0.95">
+    <animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="30s" repeatCount="indefinite"/>
   </circle>
+  <circle cx="200" cy="200" r="152" stroke="#E10600" stroke-opacity="0.35" stroke-width="1.5"/>
 
-  <text x="200" y="96" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-weight="700" font-size="15" letter-spacing="8" fill="#FF6B6B">// DEV</text>
+  <!-- selo DEV -->
+  <text x="200" y="84" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-weight="700" font-size="15" letter-spacing="8" fill="#F87171">// DEV</text>
 
-  <text x="200" y="238" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-weight="800" font-size="112" letter-spacing="2" fill="#FAFAFA">L3K</text>
+  <!-- orelhas geometricas -->
+  <path d="M120 156 L104 70 L180 118 Z" fill="#111111" stroke="#E10600" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M280 156 L296 70 L220 118 Z" fill="#111111" stroke="#F5F5F5" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M122 132 L116 92 L148 112 Z" fill="#E10600" opacity="0.75"/>
+  <path d="M278 132 L284 92 L252 112 Z" fill="#FFFFFF" opacity="0.28"/>
 
-  <rect x="168" y="262" width="64" height="3" fill="#E10600"/>
+  <!-- rosto limpo -->
+  <path d="M200 112 C148 112 114 148 114 198 C114 254 152 294 200 294 C248 294 286 254 286 198 C286 148 252 112 200 112 Z" fill="#0C0C0C" stroke="url(#aring)" stroke-width="4"/>
 
-  <text x="200" y="298" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-weight="600" font-size="14" letter-spacing="6" fill="#737373">MR LORAN3K</text>
+  <!-- olhos em fenda vermelhos -->
+  <path d="M144 186 L184 196 L144 208 Z" fill="#FF2E2E">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3.6s" repeatCount="indefinite"/>
+  </path>
+  <path d="M256 186 L216 196 L256 208 Z" fill="#FF2E2E">
+    <animate attributeName="opacity" values="1;0.7;1" dur="3.6s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- focinho minimalista -->
+  <path d="M189 234 L211 234 L200 247 Z" fill="#F87171"/>
+  <path d="M200 247 L200 258 M200 258 C193 265 184 264 180 258 M200 258 C207 265 216 264 220 258" stroke="#FCA5A5" stroke-width="3" stroke-linecap="round" fill="none"/>
+
+  <!-- bigodes discretos -->
+  <g stroke="#991B1B" stroke-width="2.5" stroke-linecap="round" opacity="0.85">
+    <path d="M130 228 L172 237"/>
+    <path d="M128 246 L172 247"/>
+    <path d="M270 228 L228 237"/>
+    <path d="M272 246 L228 247"/>
+  </g>
+
+  <text x="200" y="358" text-anchor="middle" font-family="Consolas, 'Fira Code', monospace" font-weight="800" font-size="40" letter-spacing="6" fill="url(#atext)">L3K</text>
 </svg>
