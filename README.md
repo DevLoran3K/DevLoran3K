@@ -24,13 +24,13 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Eu sou o **Mr Loran3k**, desenvolvedor brasileiro focado em **Java** e no ecossistema ao redor dele — Python, JavaScript/TypeScript, Node.js e Android. Tenho interesse crescente em **Cibersegurança**: estudo defesa, redes e boas práticas para escrever código mais seguro desde a concepção.
+Olá! Eu sou o **Mr Loran3k**, desenvolvedor de software brasileiro especializado em **Java** e no ecossistema de desenvolvimento moderno — Python, JavaScript/TypeScript, Node.js e Android. Dedico parte dos meus estudos à **Cibersegurança**, com foco em construir aplicações seguras, eficientes e bem estruturadas desde a concepção.
 
 - 💻 **Desenvolvimento:** Java, Python, JavaScript/TypeScript, Node.js e C#
-- 📱 **Android:** SDK/ADB, construção de apps e integrações
-- 🛡️ **Cibersegurança:** estudo contínuo de redes, defesa e desenvolvimento seguro
+- 📱 **Android:** SDK/ADB — criação de aplicativos e integrações
+- 🛡️ **Cibersegurança:** redes, defesa digital e desenvolvimento seguro
 - 🐧 **Ferramentas:** Git, GitHub, Linux/WSL, PowerShell e VS Code
-- 🎮 **Fora do horário:** gamer — e sempre atrás do próximo projeto
+- 🎮 **Fora do teclado:** gamer nas horas vagas
 
 > *"Código profissional é código legível, testável e seguro."*
 
