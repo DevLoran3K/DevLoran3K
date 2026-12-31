@@ -5,7 +5,7 @@
 <br>
 
 <a href="https://github.com/DevLoran3K">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2800&pause=900&color=FF3B30&center=true&vCenter=true&width=880&height=64&lines=Bem-vindo+ao+meu+perfil!;DEV+%C2%B7+Java+%C2%B7+Python+%C2%B7+Android;Ciberseguranca+e+boas+praticas;Codigo+limpo%2C+seguro+e+profissional" alt="Texto animado de boas-vindas" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=2800&pause=900&color=FF3B30&center=true&vCenter=true&width=880&height=64&lines=Bem-vindo+ao+meu+perfil!;DEV+%C2%B7+Java+%C2%B7+Rust+%C2%B7+Automacao;n8n+%C2%B7+Integracoes+e+fluxos;Ciberseguranca+e+boas+praticas" alt="Texto animado de boas-vindas" />
 </a>
 
 <br><br>
@@ -24,9 +24,10 @@
 
 ## 👨‍💻 Sobre mim
 
-Olá! Eu sou o **Mr Loran3k**, desenvolvedor de software brasileiro especializado em **Java** e no ecossistema de desenvolvimento moderno — Python, JavaScript/TypeScript, Node.js e Android. Dedico parte dos meus estudos à **Cibersegurança**, com foco em construir aplicações seguras, eficientes e bem estruturadas desde a concepção.
+Olá! Eu sou o **Mr Loran3k**, desenvolvedor de software brasileiro. Minhas linguagens principais são **Java** e **Rust**, trabalhando também com Python, JavaScript/TypeScript, Node.js e Android. Dedico parte dos meus estudos à **Cibersegurança** e à **automação de processos com n8n**, com foco em construir aplicações seguras, eficientes e bem estruturadas desde a concepção.
 
-- 💻 **Desenvolvimento:** Java, Python, JavaScript/TypeScript, Node.js e C#
+- 💻 **Linguagens principais:** Java e Rust — também Python, JavaScript/TypeScript, Node.js e C#
+- 🤖 **Automação:** fluxos e integrações com n8n, scripts em PowerShell
 - 📱 **Android:** SDK/ADB — criação de aplicativos e integrações
 - 🛡️ **Cibersegurança:** redes, defesa digital e desenvolvimento seguro
 - 🐧 **Ferramentas:** Git, GitHub, Linux/WSL, PowerShell e VS Code
@@ -41,6 +42,7 @@ Olá! Eu sou o **Mr Loran3k**, desenvolvedor de software brasileiro especializad
 <div align="center">
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -48,6 +50,7 @@ Olá! Eu sou o **Mr Loran3k**, desenvolvedor de software brasileiro especializad
 ![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -109,7 +112,7 @@ Olá! Eu sou o **Mr Loran3k**, desenvolvedor de software brasileiro especializad
 
 🚧 **Os primeiros projetos estão chegando...**
 
-Em breve os repositórios fixados (projetos Java, apps Android e estudos de cibersegurança) aparecem aqui!
+Em breve os repositórios fixados (projetos Java e Rust, automações com n8n, apps Android e estudos de cibersegurança) aparecem aqui!
 
 </div>
 
